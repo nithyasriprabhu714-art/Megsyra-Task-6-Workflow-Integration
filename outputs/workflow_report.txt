@@ -1,0 +1,21 @@
+Based on the provided document, here is the structured report:
+
+### 1. Executive Summary
+This is the weekly operations report indicating that website development is finished, while testing and deployment remain pending, with testing prioritized for completion before Friday.
+
+### 2. Key Information
+* **Priority:** Complete testing before Friday.
+
+### 3. Important Tasks
+* Testing
+* Deployment
+* Complete testing before Friday
+
+### 4. Completed Activities
+* Website development completed.
+
+### 5. Pending Activities
+* Testing and deployment.
+
+### 6. Recommended Next Actions
+* Complete testing before Friday.

@@ -1,0 +1,10 @@
+Weekly Operations Report
+
+Completed:
+Website development completed.
+
+Pending:
+Testing and deployment.
+
+Priority:
+Complete testing before Friday.
